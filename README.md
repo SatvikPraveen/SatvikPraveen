@@ -22,7 +22,7 @@ I care about strong baselines, careful evaluation and code that others can repro
 
 | Work | What it is | Links |
 | :--- | :--- | :--- |
-| **BAP-MOS** | Bandit-based adaptive prompting for segment-anything models on multi-organ ultrasound segmentation | [Paper](https://arxiv.org/abs/2608.08191) · [Code](https://github.com/SatvikPraveen/BAP-MOS) |
+| **BAP-MOS** | Bandit-based adaptive prompting for segment-anything models on multi-organ ultrasound segmentation (first author, IEEE BIBM 2026 ML4BMI workshop) | [Paper](https://arxiv.org/abs/2608.08191) · [Code](https://github.com/SatvikPraveen/BAP-MOS) |
 | **Embodied foundation models at the edge** | Survey of deployment constraints and mitigation strategies for embodied AI on edge hardware (co-author) | [Paper](https://arxiv.org/abs/2603.16952) |
 | **Demonstration selection for ICL** | Benchmark of demonstration-selection strategies for in-context learning with LLMs | [Code](https://github.com/SatvikPraveen/Optimal-Demo-Selection-ICL) |
 
