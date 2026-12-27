@@ -419,7 +419,7 @@ def build(theme):
   <mask id="artmask" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">
     <rect width="{W}" height="{H}" fill="url(#fadeL)"/>
     <g filter="url(#soft)" fill="#000">
-      <rect x="20" y="168" width="735" height="38" fill-opacity=".95"/>
+      <rect x="20" y="168" width="810" height="38" fill-opacity=".95"/>
       <rect x="20" y="206" width="850" height="34" fill-opacity=".95"/>
       <rect x="20" y="84" width="470" height="60" fill-opacity=".93"/>
     </g>
@@ -500,7 +500,7 @@ def build(theme):
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="{c['border']}"/>
 <text x="64" y="128" class="name">Satvik Praveen</text>
 <rect x="66" y="146" width="150" height="4" rx="2" fill="url(#accent)"/>
-<text x="64" y="192" class="tag">PhD Researcher  ·  Computer Vision &amp; Generative AI  ·  Efficient ML</text>
+<text x="64" y="192" class="tag">PhD Researcher  ·  Computer Vision  ·  NLP  ·  Generative AI  ·  Efficient ML</text>
 <text x="64" y="228" class="sub">Ph.D. Computer Science &amp; Engineering, University of South Florida  ·  M.S. Data Science, Texas A&amp;M</text>
 </svg>
 '''
